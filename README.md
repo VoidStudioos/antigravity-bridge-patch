@@ -1,5 +1,7 @@
 # Bridge Antigravity Patch
 
+[نسخه فارسی (Persian README)](README.fa.md)
+
 A transparent Windows launcher (PowerShell scripts and .NET 8 single-file executable) for starting Google Antigravity through a **local HTTP proxy**. This is an experimental network troubleshooting utility, not a region/account unlock or a modification of Gemini services.
 
 ## What It Does
